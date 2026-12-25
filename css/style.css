@@ -122,6 +122,42 @@ footer {
     padding: 15px;
 }
 
+/* Responsive Design for Mobile */
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    header {
+        padding: 20px 10px;
+    }
+
+    main {
+        width: 100%;
+        margin: 15px auto;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    form input,
+    form select,
+    form button {
+        width: 100%;
+    }
+
+    li {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+}
 
 
 
