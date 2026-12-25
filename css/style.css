@@ -1,0 +1,127 @@
+
+/* Basic page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* Header styling */
+header {
+    background-color: #4a69bd;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+/* Main content */
+main {
+    max-width: 900px;
+    margin: 25px auto;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #333;
+    margin-top: 0;
+}
+
+/* Form styling */
+form {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+input,
+select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+/* Button styling */
+button {
+    background-color: #4a69bd;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #344e91;
+}
+
+/* Task list styling */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    margin-bottom: 10px;
+    background-color: #f8f9fa;
+    border: 1px solid #eee;
+    border-radius: 6px;
+}
+
+/* Priority colors */
+.priority-low {
+    color: #16803c;
+    background-color: #dcfce7;
+    padding: 5px 8px;
+    border-radius: 4px;
+}
+
+.priority-medium {
+    color: #a16207;
+    background-color: #fef3c7;
+    padding: 5px 8px;
+    border-radius: 4px;
+}
+
+.priority-high {
+    color: #b91c1c;
+    background-color: #fee2e2;
+    padding: 5px 8px;
+    border-radius: 4px;
+}
+
+/* Completed task styling */
+.completed {
+    text-decoration: line-through;
+    color: #888;
+}
+
+/* Footer styling */
+footer {
+    text-align: center;
+    color: #666;
+    padding: 15px;
+}
+
+
+
+
